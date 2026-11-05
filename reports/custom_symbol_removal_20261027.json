@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-27",
+  "policy": "Delete custom-authored common symbols; retain downloaded vendor-origin symbols",
+  "deleted": [
+    {
+      "library": "Maduinos_Power_Analog",
+      "symbol": "TPS6521905RHB",
+      "file": "symbols/Maduinos_Power_Analog.kicad_symdir/TPS6521905RHB.kicad_sym",
+      "sha256_before": "6724e41059a23f32c277d50fd02fb7015af2bd11b7503bb1cf3d039d7458c170",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_Power_Analog",
+      "symbol": "TPS3808G01DBV_OD",
+      "file": "symbols/Maduinos_Power_Analog.kicad_symdir/TPS3808G01DBV_OD.kicad_sym",
+      "sha256_before": "f6f29aa2020eed8f730aa4c7f044da925e103e6d56a812d75da019ae6a3913f4",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_Connector",
+      "symbol": "DF40_100_Module",
+      "file": "symbols/Maduinos_Connector.kicad_symdir/DF40_100_Module.kicad_sym",
+      "sha256_before": "10eeac58353ead8270f07968a0b791f2d477d04a71a10dea0647457f4c521354",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_ZynqPi3",
+      "symbol": "CH340C_3V3",
+      "file": "symbols/Maduinos_ZynqPi3.kicad_symdir/CH340C_3V3.kicad_sym",
+      "sha256_before": "309065f2c727f8df09c9979e3bb71a47c1473ebd1ab5204d400c4bc9722aaf79",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_ZynqPi3",
+      "symbol": "TPS51200DRC",
+      "file": "symbols/Maduinos_ZynqPi3.kicad_symdir/TPS51200DRC.kicad_sym",
+      "sha256_before": "8eb935b8c448bf43073ed41a4480af974da9db62b6a5eebf16079c882961f3f2",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_ZynqPi3",
+      "symbol": "XC7Z010-1CLG400I",
+      "file": "symbols/Maduinos_ZynqPi3.kicad_symdir/XC7Z010-1CLG400I.kicad_sym",
+      "sha256_before": "a13dac19c8b5bf647a1c96b8c6acb2d32a5269edc31b27861a1b7f142444a46b",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_ZM4_Drawing",
+      "symbol": "KLM8G1GETF-B041",
+      "file": "symbols/Maduinos_ZM4_Drawing.kicad_symdir/KLM8G1GETF-B041.kicad_sym",
+      "sha256_before": "06c112a8b1603f34bc2e62bbbfef9fdb6489b8e9fc930459c935092bc34097a3",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_ZM4_Drawing",
+      "symbol": "TPS65218D0RSLR",
+      "file": "symbols/Maduinos_ZM4_Drawing.kicad_symdir/TPS65218D0RSLR.kicad_sym",
+      "sha256_before": "2fc2b5c4e2b049fa4670c0e99632a1cb3456fef56940da8bca060a9b0fbb1a01",
+      "verified_absent": true
+    },
+    {
+      "library": "Maduinos_ZM4_Drawing",
+      "symbol": "XC7Z020-1CLG400I",
+      "file": "symbols/Maduinos_ZM4_Drawing.kicad_symdir/XC7Z020-1CLG400I.kicad_sym",
+      "sha256_before": "401822c05a13a770c69f8179633a99e534182285d6f69cc92c4295c40e88a5d2",
+      "verified_absent": true
+    }
+  ],
+  "retained": {
+    "symbols/Maduinos_FPGA.kicad_symdir/XCZU2CG-1SFVA625E.kicad_sym": "ecaec165a821789ec930def3999b0c61cc71e7b3e5eef22ad77a302f89210bda",
+    "symbols/Maduinos_FPGA.kicad_symdir/XC7Z020-1CLG400I.kicad_sym": "3b811001ec25022584ecc179644fc756628c8270a5fa3723f2029b71cc081162",
+    "symbols/Maduinos_FPGA.kicad_symdir/XC7Z030-2FFG676I.kicad_sym": "e351b145ee7348e06264873c571cc1b4ac02346bd362a961adeeaaba10bf4b77",
+    "symbols/Maduinos_FPGA.kicad_symdir/XC7Z010-1CLG400I.kicad_sym": "9bb9b4604553ad0a89a99102c3e375b2c1ec504b6192ba65db85f1fe9ee577df",
+    "symbols/Maduinos_Memory.kicad_symdir/KLM8G1GETF-B041.kicad_sym": "a9a0b0b2cc496d02f5489f2de04623bfa7356d2df5aeda50fc21a312bbb061c6",
+    "symbols/Maduinos_Memory.kicad_symdir/MT25QU128ABA1EW9-0SIT.kicad_sym": "47ecda51eead9b2e222dffc1790fdd0b9dbe379a2ebce538f328bb4c134465e6",
+    "symbols/Maduinos_Memory.kicad_symdir/K4B4G1646E-BCMA.kicad_sym": "43c3683c341b1b619346340c03d82703a923fd95055312659515318d20b81d81",
+    "symbols/Maduinos_Power_Analog.kicad_symdir/ADC128S102CIMT_NOPB.kicad_sym": "54795b62c2f0e04a910a710fc9fcf6a83a54e30a20578bdc1d864c71fe06b61c",
+    "symbols/Maduinos_Power_Analog.kicad_symdir/TPS65218D0RSLR.kicad_sym": "e68c86626f53e1f5a28a895c44061715b37350602f90a5fa9a576f4ca196fd71",
+    "symbols/Maduinos_Power_Analog.kicad_symdir/TLC5922DAPR.kicad_sym": "2e5cd303317ac48c69604a62eddb42fe1b01f44d962e8fd3582e80426a1dc44c"
+  },
+  "status": "PASS",
+  "verification": "9 native entries deleted through Konnect MCP; 10 vendor-origin files byte-identical",
+  "library_integrity_check": "tools/check_library.py: ALL OK (system official footprints)",
+  "tool_validation": "Konnect delete_symbol native entry and compact/multi-symbol safety regression tests: 2 passed",
+  "scope_note": "Existing embedded symbols in project schematics were not removed; those copies no longer have a matching custom shared-library entry."
+}
